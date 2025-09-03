@@ -88,36 +88,57 @@ body {
   padding: 0;
   margin: 0;
 }
-
-.timeline-list li {
-  background: #21262d;
-  padding: 1rem;
-  margin: 0.7rem 0;
-  border-radius: 12px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  transition: all 0.3s ease;
-  cursor: pointer;
-}
-
 .timeline-list li:hover {
   background: #30363d;
   transform: scale(1.02);
   box-shadow: 0px 4px 15px rgba(189,80,255,0.4);
 }
 
-/*Icons + Time*/
+.timeline-list li {
+  position: relative;
+  background: #21262d;
+  padding: 2rem;
+  margin: 0.7rem 0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Icon on left */
 .icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
   font-size: 1.2rem;
-  margin-right: 10px;
   color: #BD50FF;
 }
 
+/* Event perfectly centered */
+.event_timeline {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%); /* centers regardless of its own width */
+  white-space: nowrap;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Time on right */
 .time {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
   font-size: 0.9rem;
   color: #58a6ff;
 }
+
+
+
+
+
 .day_timeline{
 	font-size: 1.6rem;
   margin-bottom: 1rem;
@@ -128,5 +149,6 @@ body {
 	text-align:center;
 }
 .event_timeline{
-  margin: ;  
+  text-align: center;
+
 }
