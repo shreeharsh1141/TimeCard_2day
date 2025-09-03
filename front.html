@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hackathon Event Timeline</title>
+  <link rel="stylesheet" href="styles_timeline.css">
+</head>
+<body>
+  <section class="timeline-section">
+    <h2 class="page-subheading">Event Timeline</h2>
+    <p class="timeline-subtitle">Complete schedule for the 24-hour hardware hackathon journey</p>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab-btn active" onclick="showDay('day1')">Day 1 - 18th Oct</button>
+      <button class="tab-btn" onclick="showDay('day2')">Day 2 - 19th Oct</button>
+    </div>
+
+    <!-- Day 1 Timeline -->
+    <div id="day1" class="timeline-card active">
+      <h3 class="day_timeline">Day 1 - 18th October 2025</h3>
+      <p class="timeline-sub">Registrations, Kickoff & Hack Begins</p>
+      <ul class="timeline-list">
+        <li><span class="icon">📝</span> <span class="event_timeline">Check-in</span><span class="time">8:00 AM – 9:30 AM</span></li>
+        <li><span class="icon">🎤</span> <span class="event_timeline">Inaugration</span><span class="time">9:45 AM – 10:45 AM</span></li>
+        <li><span class="icon">📓</span> <span class="event_timeline">Guidelines</span><span class="time">10:45 AM – 11:00 AM</span></li>
+        <li><span class="icon">💻</span> <span class="event_timeline">Hacking Begins</span><span class="time">11:00 AM</span></li>
+        <li><span class="icon">🍔</span> <span class="event_timeline">Lunch Break</span> <span class="time">1:30 PM – 2:30 PM</span></li>
+        <li><span class="icon">☕</span> <span class="event_timeline">Snacks</span><span class="time">6:00 PM - 6:30 PM</span></li>
+        <li><span class="icon">✅</span> <span class="event_timeline">Checkpoint-1</span><span class="time">6:30 PM - 8:30 PM</span></li>
+        <li><span class="icon">🍽️</span> <span class="event_timeline">Dinner</span><span class="time">8:30 PM - 9:30 PM</span></li>
+        <li><span class="icon">🤝</span> <span>Checkpoint-1</span><span class="time">10 PM</span></li>
+      </ul>
+    </div>
+
+    <!-- Day 2 Timeline -->
+    <div id="day2" class="timeline-card">
+      <h3 class="day_timeline">Day 2 - 19th October 2025</h3>
+      <p class="timeline-sub">Final Sprint & Presentations</p>
+      <ul class="timeline-list">
+        <li><span class="icon">🍪</span> <span class="event_timeline">Snacks</span><span class="time">1:00 AM – 1:30 AM</span></li>
+        <li><span class="icon">🥞</span> <span class="event_timeline">Breakfast</span><span class="time">8:00 AM – 9:00 AM</span></li>
+        <li><span class="icon">✅</span> <span class="event_timeline">Checkpoint-2</span><span class="time">9:00 AM – 11:00 AM</span></li>
+        <li><span class="icon">🏆</span> <span class="event_timeline">Valedictory</span><span class="time">12:00 PM – 1:00 PM</span></li>
+        <li><span class="icon">🍴</span> <span class="event_timeline">Lunch Break</span><span class="time">1:00 PM – 2:00 PM</span></li>
+        <li><span class="icon">🚪</span> <span class="event_timeline">Checkout</span><span class="time">2:00 PM</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <script>
+    function showDay(day) {
+      document.querySelectorAll('.timeline-card').forEach(c => c.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(day).classList.add('active');
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
